@@ -150,9 +150,6 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-STATICFILES_DIRS = [
-    os.path.join(BASE_DIR, 'static'),  # Path to your static folder
-]
 
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')  # This will be created by collectstatic
 
