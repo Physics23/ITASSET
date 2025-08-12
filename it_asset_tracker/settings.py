@@ -35,7 +35,7 @@ SECRET_KEY = config('SECRET_KEY')
 #DEBUG = True
 DEBUG = config('DEBUG', cast=bool) 
 
-ALLOWED_HOSTS = ['hou6-e6a3515a358d.herokuapp.com', 'localhost', '127.0.0.1']
+ALLOWED_HOSTS = ['https://ithou6-8d3d395da6e3.herokuapp.com/', 'localhost', '127.0.0.1']
 
 
 
